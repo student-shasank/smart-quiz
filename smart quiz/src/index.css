@@ -1,0 +1,191 @@
+/* -------------------------------
+   GLOBAL STYLES
+-------------------------------- */
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: linear-gradient(135deg, #e3f2ff, #ffffff);
+  margin: 0;
+  padding: 30px;
+}
+
+/* Smooth fade animation for components */
+.fade-in {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* -------------------------------
+   QUIZ CONTAINER
+-------------------------------- */
+.quiz-container {
+  max-width: 650px;
+  margin: auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s;
+}
+
+.quiz-container:hover {
+  box-shadow: 0 10px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.quiz-container h1 {
+  text-align: center;
+  color: #222;
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* Question counter */
+.quiz-container p {
+  text-align: center;
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+
+/* -------------------------------
+   QUESTION BLOCK
+-------------------------------- */
+.question-box {
+  margin-bottom: 20px;
+  animation: fadeSlide 0.4s ease;
+}
+
+.question-box h2 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* -------------------------------
+   OPTIONS / BUTTONS
+-------------------------------- */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Choice button */
+.option-btn {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #dadada;
+  background: #fafafa;
+  cursor: pointer;
+  font-size: 17px;
+  transition: all 0.25s ease;
+  text-align: left;
+}
+
+.option-btn:hover {
+  background: #e6f1ff;
+  border-color: #007bff;
+  transform: translateY(-3px);
+}
+
+.option-btn:active {
+  transform: scale(0.97);
+}
+
+/* Correct / wrong (optional future use) */
+.option-btn.correct {
+  background: #c2f7c2;
+  border-color: #4caf50;
+}
+
+.option-btn.wrong {
+  background: #ffd4d4;
+  border-color: #ff4d4d;
+}
+
+
+/* -------------------------------
+   RESULT SCREEN
+-------------------------------- */
+.result-box {
+  text-align: center;
+}
+
+.result-box h2 {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.result-score {
+  font-size: 20px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* Restart Button */
+.restart-btn {
+  padding: 12px 20px;
+  font-size: 18px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.2s;
+}
+
+.restart-btn:hover {
+  background: #0066d3;
+  transform: translateY(-2px);
+}
+
+.restart-btn:active {
+  transform: scale(0.97);
+}
+
+
+/* -------------------------------
+   RESPONSIVE DESIGN
+-------------------------------- */
+@media (max-width: 480px) {
+  body {
+    padding: 20px;
+  }
+
+  .quiz-container {
+    padding: 20px;
+  }
+
+  .quiz-container h1 {
+    font-size: 26px;
+  }
+
+  .question-box h2 {
+    font-size: 20px;
+  }
+
+  .option-btn {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .restart-btn {
+    width: 100%;
+  }
+}
